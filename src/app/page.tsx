@@ -45,12 +45,6 @@ export default function Home() {
             >
               Complete Form
             </Link>
-            <Link
-              href="/donate"
-              className="rounded-full bg-[#9a9a9a] px-8 py-3 text-sm font-semibold text-white hover:opacity-90"
-            >
-              Donate
-            </Link>
           </div>
         </div>
       </section>

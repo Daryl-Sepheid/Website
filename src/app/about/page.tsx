@@ -95,10 +95,10 @@ export default function AboutPage() {
               </p>
               <div className="flex justify-center">
                 <Link
-                  href="/donate"
-                  className="rounded-full bg-[#9a9a9a] px-8 py-3 text-sm font-semibold text-white hover:opacity-90"
+                  href="/work-with-us"
+                  className="rounded-full bg-[#e0672a] px-8 py-3 text-sm font-semibold uppercase tracking-wide text-white hover:opacity-90"
                 >
-                  Donate
+                  Complete Form
                 </Link>
               </div>
             </div>

@@ -2,10 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 const NAV_LINKS = [
-  { href: "/#work-with-us", label: "Work with us" },
+  { href: "/work-with-us", label: "Work with us" },
   { href: "/about", label: "About" },
   { href: "/leadership", label: "Leadership" },
-  { href: "/donate", label: "Donate" },
 ];
 
 export default function Header() {
