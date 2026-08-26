@@ -8,11 +8,11 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-[#dcdcdc]">
       <Header />
 
-      <section className="bg-[#262626] px-6 py-20 text-center sm:px-10">
+      <section className="bg-[#262626] px-6 py-10 text-center sm:px-10">
         <h1 className="mx-auto max-w-4xl text-4xl font-bold leading-tight text-white sm:text-6xl">
           Sepheid: Generative AI Solutions for Non-Profits
         </h1>
-        <p className="mt-8 text-xl font-medium text-[#e0672a] sm:text-2xl">
+        <p className="mt-6 text-xl font-medium text-[#e0672a] sm:text-2xl">
           Redefining Impact Without the High Costs
         </p>
       </section>
