@@ -17,7 +17,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section id="work-with-us" className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-16 sm:grid-cols-2 sm:px-10 sm:py-24">
+      <section id="work-with-us" className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-10 sm:grid-cols-2 sm:px-10 sm:py-12">
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm bg-[#c4c4c4]">
           <Image
             src="/WomanServerRoom.webp"
