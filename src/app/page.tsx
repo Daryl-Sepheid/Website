@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -17,8 +18,14 @@ export default function Home() {
       </section>
 
       <section id="work-with-us" className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-16 sm:grid-cols-2 sm:px-10 sm:py-24">
-        <div className="aspect-[4/3] w-full overflow-hidden rounded-sm bg-[#c4c4c4]">
-          {/* Replace with the site's photo, e.g. public/work-with-us.jpg */}
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm bg-[#c4c4c4]">
+          <Image
+            src="/WomanServerRoom.webp"
+            alt="Sepheid team member reviewing work in a server room"
+            fill
+            className="object-cover"
+            priority
+          />
         </div>
         <div className="flex flex-col justify-center gap-6">
           <h2 className="text-5xl text-[#1a1a1a]">Work with us</h2>
