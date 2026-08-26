@@ -49,9 +49,8 @@ export default function LeadershipPage() {
                   className="object-cover"
                 />
               </div>
-              <h2 className="mt-6 text-2xl text-[#e0672a]">
-                {leader.name} ({leader.title})
-              </h2>
+              <h2 className="mt-6 text-2xl font-bold text-[#e0672a]">{leader.name}</h2>
+              <p className="mt-1 text-lg text-[#e0672a]">{leader.title}</p>
               <p className="mt-3 text-base leading-relaxed text-[#1a1a1a]">{leader.bio}</p>
             </div>
           ))}
