@@ -2,7 +2,7 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-const LEADERS = [
+const OFFICERS = [
   {
     name: "Michael Loss",
     title: "Chief Technical Architect",
@@ -21,6 +21,9 @@ const LEADERS = [
     image: "/AdrienneGuldin.webp",
     bio: "Adrienne Guldin is a results-driven leader who, as Board President, has guided organizations in achieving their mission through strategic oversight and governance. Drawing on experience in the legal and entertainment industries, she has led initiatives that enhanced growth and community engagement. As Board President of The Alliance of Local Service Organizations and Chicago Tap Theatre, Adrienne leveraged her expertise in general management and passion for the arts to foster collaboration, improve operations, and create lasting community impact.",
   },
+];
+
+const DIRECTORS = [
   {
     name: "Chris Gonzales",
     title: "Director, AI Governance and Policy",
@@ -31,12 +34,12 @@ const LEADERS = [
 
 export default function LeadershipPage() {
   return (
-    <div className="flex flex-1 flex-col bg-[#dcdcdc]">
+    <div className="flex flex-1 flex-col bg-white">
       <Header />
 
       <section className="bg-[#dcdcdc] px-6 py-16 sm:px-10 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-x-12 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
-          {LEADERS.map((leader) => (
+          {OFFICERS.map((leader) => (
             <div key={leader.name} className="flex flex-col">
               <div className="relative mx-auto aspect-square w-full max-w-xs overflow-hidden rounded-full sm:mx-0">
                 <Image
@@ -50,6 +53,26 @@ export default function LeadershipPage() {
                 {leader.name} ({leader.title})
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#1a1a1a]">{leader.bio}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-white px-6 py-16 sm:px-10 sm:py-20">
+        <div className="mx-auto grid max-w-7xl gap-x-12 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
+          {DIRECTORS.map((leader) => (
+            <div key={leader.name} className="flex flex-col">
+              <div className="relative aspect-square w-full max-w-[15rem] overflow-hidden rounded-full">
+                <Image
+                  src={leader.image}
+                  alt={leader.name}
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <h2 className="mt-6 text-2xl text-[#1a1a1a]">{leader.name}</h2>
+              <p className="mt-2 text-base font-semibold text-[#1a1a1a]">{leader.title}</p>
+              <p className="mt-2 text-base leading-relaxed text-[#1a1a1a]">{leader.bio}</p>
             </div>
           ))}
         </div>
