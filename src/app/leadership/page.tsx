@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 const OFFICERS = [
   {
     name: "Michael Loss",
-    title: "Chief Technical Architect",
+    title: "Chief Technical Architect and CEO",
     image: "/MikeLoss.webp",
     bio: "As a Principal Generative AI Solutions Architect, Mike specializes in building cutting-edge AI solutions that transform business operations. With deep expertise in Generative AI, Retrieval-Augmented Generation (RAG), and Cloud AI architectures, Mike helps organizations design, implement, and scale AI applications that drive real business impact. Mike serves as the Chief Technology Architect, bringing strategic vision and leadership to AI-driven innovation.",
   },
